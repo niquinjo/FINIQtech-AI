@@ -1,15 +1,38 @@
-# Arquivos de ambiente (SEGURANÇA!)
-.env
+# Environment variables
+.env*
+!.env.example
 
-# Pastas de ambiente virtual (Python)
+# Python virtual environments
+.venv/
 venv/
 env/
-__pycache__/
 
-# Dependências (não subir para o Git, pois são instaladas no servidor)
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Dependencies and builds
 node_modules/
 dist/
 build/
+*.egg-info/
 
-# Sistema
+# Logs
+*.log
+logs/
+
+# Sensitive files
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+
+# System
 .DS_Store
+Thumbs.db
+Desktop.ini
